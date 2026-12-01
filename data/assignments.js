@@ -1,8 +1,8 @@
 window.CONTENT_ASSIGNMENTS = String.raw`
 <section id="asgn-overview" class="section-block">
   <div class="section-header">
-    <h2>授業課題（第1回〜第6回）総まとめ</h2>
-    <span class="page-tag">全6回・重要問題厳選</span>
+    <h2>授業課題（第1回〜第7回）総まとめ</h2>
+    <span class="page-tag">全7回・重要問題厳選</span>
   </div>
 
   <div class="card card-warn" data-kind="info" data-exam="true">
@@ -10,7 +10,7 @@ window.CONTENT_ASSIGNMENTS = String.raw`
       <h3 class="card-title">課題一覧（試験対策の優先復習リスト）</h3>
       <span class="badge badge-exam">★最優先</span>
     </div>
-    <p style="margin-bottom:8px;">授業で出題された全6回の課題を回ごとに整理しました。<strong>課題に出た問題＝試験でそのまま、または類題として出題されやすい最重要問題</strong>です。</p>
+    <p style="margin-bottom:8px;">授業で出題された全7回の課題を回ごとに整理しました。<strong>課題に出た問題＝試験でそのまま、または類題として出題されやすい最重要問題</strong>です。</p>
     <div class="table-wrap">
       <table class="math-table">
         <thead><tr><th>回</th><th>単元テーマ</th><th>出題された教科書問題</th></tr></thead>
@@ -20,7 +20,8 @@ window.CONTENT_ASSIGNMENTS = String.raw`
           <tr><td><strong>第3回</strong></td><td>調和関数と正則関数の構成・指数関数</td><td>p.152 演習10(1)(2) ／ p.150 問題1(1)(2)(4) ／ p.150 問題2(1)(2)</td></tr>
           <tr><td><strong>第4回</strong></td><td>三角・双曲線・対数・逆三角関数</td><td>p.145 問2(1)(2) ／ p.146 問4(1)(2) ／ p.149 問6(1)〜(3) ／ p.150 問題1(3)(5)(6) ／ 問題2(3)〜(6) ／ p.151 問題3(1)(2) ／ 演習9(1)〜(3)</td></tr>
           <tr><td><strong>第5回</strong></td><td>複素積分・コーシーの定理・不定積分</td><td>p.154 問1(1)(2) ／ p.161 問1(1)(2) ／ p.168 演習1(1)(2) ／ p.168 演習2(1)〜(3)</td></tr>
-          <tr><td><strong>第6回</strong></td><td>コーシーの定理・積分公式・拡張公式</td><td>p.163 問題1(1)〜(4) ／ p.167 問題1(1)〜(5) ／ p.168 演習5(1)(2) ／ p.168 演習6(2)</td></tr>
+          <tr><td><strong>第6回</strong></td><td>コーシーの定理・コーシー積分公式</td><td>p.163 問題1(1)〜(4) ／ p.167 問題1(1)〜(3) ／ p.168 演習5(1)(2) ／ 演習6(2) ／ 演習8 ／ p.169 演習9・10</td></tr>
+          <tr><td><strong>第7回</strong></td><td>コーシー積分公式の拡張（高階導関数）</td><td>p.167 問題1(4)(5) ／ p.168 演習6(1) ／ 演習7 ／ <strong>p.189 演習4(3)(4)</strong></td></tr>
         </tbody>
       </table>
     </div>
@@ -285,46 +286,127 @@ window.CONTENT_ASSIGNMENTS = String.raw`
 
 <section id="asgn-6" class="section-block">
   <div class="section-header">
-    <h2>課題 第6回：コーシーの定理・積分公式・拡張公式</h2>
-    <span class="page-tag">p.163, 167, 168</span>
+    <h2>課題 第6回：コーシーの定理・コーシー積分公式</h2>
+    <span class="page-tag">p.163, 167〜169</span>
   </div>
 
   <div class="problem-card" data-kind="problem" data-exam="true">
     <div class="problem-head">
       <div class="card-title-row">
-        <h3 class="card-title">第6回 全問（p.163 問題1・p.167 問題1・p.168 演習5, 6(2)）</h3>
+        <h3 class="card-title">第6回 全問（p.163 問題1・p.167 問題1(1)〜(3)・演習5, 6(2), 8, 9, 10）</h3>
         <span class="badge badge-exam">★試験頻出</span>
       </div>
       <ul class="problem-sublist">
         <li><strong>p.163 問題1</strong> (1) $\int_{|z|=2}\frac{z}{z^2-1}dz$　(2) $\int_{|z|=3}\frac{z}{(z-2i)(z+i)}dz$　(3) $\int_{|z|=1}\frac{dz}{z^2-2z}$　(4) $\int_{|z-i|=1}\frac{dz}{(z-i)(z+1)}$</li>
-        <li><strong>p.167 問題1（$C:|z-1|=3$）</strong> (1) $\int_C\frac{z^2}{z+i}dz$　(2) $\int_C\frac{\cos\pi z}{z+1}dz$　(3) $\int_C\frac{z}{(z-1)(z-3i)}dz$　(4) $\int_C\frac{e^{iz}}{(z-\pi)^2}dz$　(5) $\int_C\frac{z^2+4}{z^3}dz$</li>
-        <li><strong>p.168 演習5</strong> (1) $\int_{|z|=3}\frac{z}{z^2+3iz-2}dz$　(2) $\int_{|z-i|=3}\frac{z^2}{z^2+z-2}dz$</li>
-        <li><strong>p.168 演習6(2)</strong> $\int_{|z-i|=3}\frac{e^{\pi z}}{z^2-3iz}dz$</li>
+        <li><strong>p.167 問題1（$C:|z-1|=3$）</strong> (1) $\int_C\frac{z^2}{z+i}dz$　(2) $\int_C\frac{\cos\pi z}{z+1}dz$　(3) $\int_C\frac{z}{(z-1)(z-3i)}dz$</li>
+        <li><strong>p.168 演習5・6(2)</strong> 5(1) $\int_{|z|=3}\frac{z}{z^2+3iz-2}dz$　5(2) $\int_{|z-i|=3}\frac{z^2}{z^2+z-2}dz$　6(2) $\int_{|z-i|=3}\frac{e^{\pi z}}{z^2-3iz}dz$</li>
+        <li><strong>p.168〜169 演習8・9・10</strong> 8: $\int_{|\zeta|=2}\frac{d\zeta}{\zeta(\zeta-z)}$　9: $\int_{|z-a|=1}\frac{zf(z)-af(a)}{z-a}dz$　10: 平均値定理の証明</li>
       </ul>
     </div>
     <details class="solution-details">
       <summary>解答・詳しい解法を見る</summary>
       <div class="solution-body">
         <div class="sol-item">
-          <strong>p.163 問題1</strong>（特異点の内外判定＋部分分数分解）<br>
-          (1) $z=\pm 1$（両方内部）。$\frac{1}{2}(\frac{1}{z-1}+\frac{1}{z+1}) \Rightarrow \frac{1}{2}(2\pi i+2\pi i) =$ <span class="sol-ans">$2\pi i$</span><br>
-          (2) $z=2i,-i$（両方内部）。$\frac{2/3}{z-2i}+\frac{1/3}{z+i} \Rightarrow (\frac{2}{3}+\frac{1}{3})2\pi i =$ <span class="sol-ans">$2\pi i$</span><br>
-          (3) $z=0$（内部）, $z=2$（<strong>外部</strong>）。$\frac{1}{2}(\frac{1}{z-2}-\frac{1}{z}) \Rightarrow \frac{1}{2}(0-2\pi i) =$ <span class="sol-ans">$-\pi i$</span><br>
-          (4) $z=i$（内部）, $z=-1$（$|-1-i|=\sqrt{2}>1$ で<strong>外部</strong>）。$\frac{2\pi i}{1+i} = \frac{2\pi i(1-i)}{2} =$ <span class="sol-ans">$(1+i)\pi$</span>
+          <strong>p.163 問題1</strong>（特異点の内外判定＋小円分解・積分公式）<br>
+          (1) $z=\pm 1$（両方内部）。$2\pi i\cdot\frac{1}{1+1} + 2\pi i\cdot\frac{-1}{-1-1} = \pi i+\pi i =$ <span class="sol-ans">$2\pi i$</span><br>
+          (2) $z=2i,-i$（両方内部）。$2\pi i\cdot\frac{2i}{2i+i} + 2\pi i\cdot\frac{-i}{-i-2i} = 2\pi i(\frac{2}{3}+\frac{1}{3}) =$ <span class="sol-ans">$2\pi i$</span><br>
+          (3) $z=0$（内部）, $z=2$（<strong>外部</strong>）。$2\pi i\cdot\frac{1}{0-2} =$ <span class="sol-ans">$-\pi i$</span><br>
+          (4) $z=i$（内部）, $z=-1$（$|-1-i|=\sqrt{2}>1$ で<strong>外部</strong>）。$2\pi i\cdot\frac{1}{i+1} = \frac{2\pi i(1-i)}{2} =$ <span class="sol-ans">$(1+i)\pi$</span>
         </div>
         <div class="sol-item">
-          <strong>p.167 問題1（$C:|z-1|=3$：中心 $1$、半径 $3$）</strong><br>
+          <strong>p.167 問題1 (1)〜(3)（$C:|z-1|=3$：中心 $1$、半径 $3$）</strong><br>
           (1) $a=-i$（距離 $\sqrt{2}<3$：内部）。$2\pi i(-i)^2 =$ <span class="sol-ans">$-2\pi i$</span><br>
           (2) $a=-1$（距離 $2<3$：内部）。$2\pi i\cos(-\pi) =$ <span class="sol-ans">$-2\pi i$</span><br>
-          (3) $z=1$（内部）, $z=3i$（距離 $\sqrt{10}>3$：<strong>外部</strong>）。$f(z)=\frac{z}{z-3i} \Rightarrow 2\pi i\cdot\frac{1}{1-3i} =$ <span class="sol-ans">$\dfrac{-3+i}{5}\pi$</span><br>
-          (4) $a=\pi$（距離 $\pi-1<3$：内部）。2乗なので拡張公式：$f'(z)=ie^{iz} \Rightarrow 2\pi i(ie^{i\pi}) = -2\pi(-1) =$ <span class="sol-ans">$2\pi$</span><br>
-          (5) $a=0$（距離 $1<3$：内部）。3乗なので拡張公式：$f''(z)=2 \Rightarrow \frac{2\pi i}{2!}\cdot 2 =$ <span class="sol-ans">$2\pi i$</span>
+          (3) $z=1$（内部）, $z=3i$（距離 $\sqrt{10}>3$：<strong>外部</strong>）。$f(z)=\frac{z}{z-3i} \Rightarrow 2\pi i\cdot\frac{1}{1-3i} =$ <span class="sol-ans">$\dfrac{-3+i}{5}\pi$</span>
         </div>
         <div class="sol-item">
-          <strong>p.168 演習5 &amp; 6(2)</strong>（複数極を小円 $\Gamma_1, \Gamma_2$ に分けてそれぞれ積分公式）<br>
+          <strong>p.168 演習5 &amp; 6(2)</strong>（複数極を小円 $C_1, C_2$ に分けてそれぞれ積分公式）<br>
           5.(1) 分母 $(z+i)(z+2i)$（$-i, -2i$ 両方内部）。$2\pi i\cdot\frac{-i}{-i+2i} + 2\pi i\cdot\frac{-2i}{-2i+i} = -2\pi i + 4\pi i =$ <span class="sol-ans">$2\pi i$</span><br>
           5.(2) 分母 $(z-1)(z+2)$（中心 $i$ からの距離 $\sqrt{2}, \sqrt{5}<3$ で両方内部）。$2\pi i\cdot\frac{1^2}{1+2} + 2\pi i\cdot\frac{(-2)^2}{-2-1} = 2\pi i(\frac{1}{3}-\frac{4}{3}) =$ <span class="sol-ans">$-2\pi i$</span><br>
           6.(2) 分母 $z(z-3i)$（中心 $i$ からの距離 $1, 2<3$ で両方内部）。$2\pi i\cdot\frac{e^0}{-3i} + 2\pi i\cdot\frac{e^{3\pi i}}{3i} = -\frac{2}{3}\pi - \frac{2}{3}\pi =$ <span class="sol-ans">$-\dfrac{4}{3}\pi$</span>（$\because e^{3\pi i}=-1$）
+        </div>
+        <div class="sol-item">
+          <strong>p.168〜169 演習8・9・10</strong><br>
+          ・<strong>演習8：</strong>$|z|<2$ のとき $\zeta=0, z$ 両方内部 $\Rightarrow 2\pi i\frac{1}{0-z}+2\pi i\frac{1}{z} =$ <span class="sol-ans">$0$</span>（$z=0$ も $0$）。$|z|>2$ のとき $\zeta=0$ のみ内部 $\Rightarrow 2\pi i\frac{1}{0-z} =$ <span class="sol-ans">$-\dfrac{2\pi i}{z}$</span><br>
+          ・<strong>演習9：</strong>$g(z)=zf(z)-af(a)$ は $|z-a|<2$ で正則。積分公式より $2\pi i(af(a)-af(a)) =$ <span class="sol-ans">$0$</span><br>
+          ・<strong>演習10：</strong>$f(a)=\frac{1}{2\pi i}\int_{|z-a|=R}\frac{f(z)}{z-a}dz$ に $z=a+Re^{i\theta},\; dz=iRe^{i\theta}d\theta$ を代入すると $f(a)=\dfrac{1}{2\pi}\displaystyle\int_0^{2\pi}f(a+Re^{i\theta})\,d\theta$。
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="asgn-7" class="section-block">
+  <div class="section-header">
+    <h2>課題 第7回：コーシー積分公式の拡張（高階導関数公式）</h2>
+    <span class="page-tag">p.167, 168, 189</span>
+  </div>
+
+  <div class="problem-card" data-kind="problem" data-exam="true">
+    <div class="problem-head">
+      <div class="card-title-row">
+        <h3 class="card-title">第7回 全問（p.167 問題1(4)(5)・p.168 演習6(1), 7・p.189 演習4(3)(4)）</h3>
+        <span class="badge badge-exam">★試験頻出</span>
+      </div>
+      <ul class="problem-sublist">
+        <li><strong>p.167 問題1（$C:|z-1|=3$）</strong><br>(4) $\displaystyle\int_C \frac{e^{iz}}{(z-\pi)^2}\,dz$　(5) $\displaystyle\int_C \frac{z^2+4}{z^3}\,dz$</li>
+        <li><strong>p.168 演習6(1)（$C:|z-i|=3$）</strong><br>$\displaystyle\int_C \frac{1}{e^z(z-\pi i)^2}\,dz$</li>
+        <li><strong>p.168 演習7</strong><br>$\displaystyle\int_C \frac{f(z)}{(z-a)^2}\,dz = \int_C \frac{f'(z)}{z-a}\,dz$ を証明せよ</li>
+        <li><strong>p.189 演習4（$C:|z|=3$）</strong><br>(3) $\displaystyle\int_C \frac{z}{(z+1)^2(z-2)}\,dz$　(4) $\displaystyle\int_C \frac{z+2}{z^2(z-4)}\,dz$</li>
+      </ul>
+    </div>
+    <details class="solution-details">
+      <summary>解答・詳しい解法を見る（図解・途中式つき）</summary>
+      <div class="solution-body">
+        <div class="sol-item">
+          <strong>p.167 問題1 (4)（$C:|z-1|=3$）</strong><br>
+          特異点は $z=\pi$。中心 $1$ からの距離は $|\pi - 1| = \pi - 1 \approx 2.14 < 3$ より円 $C$ の<strong>内部</strong>。<br>
+          分母が2乗なので<strong>拡張公式（$n=1$）</strong>を使う。$f(z)=e^{iz}$ は $C$ の内部・周上で正則、$f'(z)=ie^{iz}$ より、
+          $$\int_C \frac{e^{iz}}{(z-\pi)^2}\,dz = 2\pi i\, f'(\pi) = 2\pi i\cdot ie^{i\pi} = -2\pi\cdot(-1) = 2\pi$$
+          <span class="sol-ans">$2\pi$</span>
+        </div>
+        <div class="sol-item">
+          <strong>p.167 問題1 (5)（$C:|z-1|=3$）</strong><br>
+          特異点は $z=0$。$|0-1|=1<3$ より円 $C$ の<strong>内部</strong>。<br>
+          分母が3乗 $z^3=(z-0)^{2+1}$ なので<strong>拡張公式（$n=2$）</strong>を使う。$f(z)=z^2+4 \Rightarrow f'(z)=2z \Rightarrow f''(z)=2$ より、
+          $$\int_C \frac{z^2+4}{z^3}\,dz = \frac{2\pi i}{2!}f''(0) = \pi i \cdot 2 = 2\pi i$$
+          <span class="sol-ans">$2\pi i$</span>
+        </div>
+        <div class="sol-item">
+          <strong>p.168 演習6 (1)（$C:|z-i|=3$）</strong><br>
+          $e^z \neq 0$ より特異点は $z=\pi i$ のみ。中心 $i$ からの距離は $|\pi i - i| = \pi - 1 \approx 2.14 < 3$ より円 $C$ の<strong>内部</strong>。<br>
+          $f(z)=e^{-z}$ とおくと $C$ の内部・周上で正則、$f'(z)=-e^{-z}$。拡張公式（$n=1$）より、
+          $$\int_C \frac{1}{e^z(z-\pi i)^2}\,dz = \int_C \frac{e^{-z}}{(z-\pi i)^2}\,dz = 2\pi i\, f'(\pi i) = 2\pi i(-e^{-\pi i}) = 2\pi i\cdot(-(-1)) = 2\pi i$$
+          <span class="sol-ans">$2\pi i$</span>
+        </div>
+        <div class="sol-item">
+          <strong>p.168 演習7（証明）</strong><br>
+          ・左辺：$f(z)$ は $C$ とその内部で正則、$a$ は $C$ の内部にあるから、コーシー積分公式の拡張（$n=1$）より $\displaystyle\int_C \frac{f(z)}{(z-a)^2}\,dz = 2\pi i\, f'(a)$。<br>
+          ・右辺：正則関数の導関数 $f'(z)$ も同じ領域 $D$ で正則（定理3.6）であるから、$f'(z)$ にコーシー積分公式を適用すると $\displaystyle\int_C \frac{f'(z)}{z-a}\,dz = 2\pi i\, f'(a)$。<br>
+          よって両辺ともに $2\pi i\, f'(a)$ に等しいから等式が成り立つ。
+        </div>
+        <div class="sol-item">
+          <strong>p.189 演習4 (3) $\displaystyle\int_{|z|=3}\frac{z}{(z+1)^2(z-2)}\,dz$（★重要：2重極＋1重極の混合！）</strong><br>
+          ① <strong>内外判定：</strong>特異点は $z=-1$（$|-1|=1<3$：内部）と $z=2$（$|2|=2<3$：内部）。<strong>2点とも円 $C$ の内部</strong>。<br>
+          ② <strong>小円 $C_1, C_2$ への分解：</strong>$z=-1$ のみを囲む小円 $C_1$ と $z=2$ のみを囲む小円 $C_2$ に分ける（定理3.4）：
+          $$\int_C \frac{z}{(z+1)^2(z-2)}\,dz = \int_{C_1} \frac{\frac{z}{z-2}}{(z+1)^2}\,dz + \int_{C_2} \frac{\frac{z}{(z+1)^2}}{z-2}\,dz$$
+          ③ <strong>それぞれ公式を適用（$C_1$ は拡張公式 $n=1$、$C_2$ は基本公式！）：</strong><br>
+          ・$C_1$ 側：$f_1(z)=\dfrac{z}{z-2}$ は $C_1$ 内で正則。商の微分より
+          $$f_1'(z) = \frac{1\cdot(z-2) - z\cdot 1}{(z-2)^2} = -\frac{2}{(z-2)^2} \implies f_1'(-1) = -\frac{2}{(-3)^2} = -\frac{2}{9}$$
+          ・$C_2$ 側：$f_2(z)=\dfrac{z}{(z+1)^2}$ は $C_2$ 内で正則。$f_2(2) = \dfrac{2}{3^2} = \dfrac{2}{9}$。<br>
+          ④ <strong>合計：</strong>
+          $$2\pi i\, f_1'(-1) + 2\pi i\, f_2(2) = 2\pi i\left(-\frac{2}{9}\right) + 2\pi i\left(\frac{2}{9}\right) = -\frac{4}{9}\pi i + \frac{4}{9}\pi i = 0$$
+          <span class="sol-ans">$0$</span>
+        </div>
+        <div class="sol-item">
+          <strong>p.189 演習4 (4) $\displaystyle\int_{|z|=3}\frac{z+2}{z^2(z-4)}\,dz$</strong><br>
+          ① <strong>内外判定：</strong>特異点は $z=0$（$|0|=0<3$：<strong>内部</strong>）と $z=4$（$|4|=4>3$：<strong>外部！</strong>）。<br>
+          ② <strong>外部の因子を $f(z)$ にまとめる：</strong>$f(z)=\dfrac{z+2}{z-4}$ は円 $C:|z|=3$ の内部および周上で正則！<br>
+          商の微分より、
+          $$f'(z) = \frac{1\cdot(z-4) - (z+2)\cdot 1}{(z-4)^2} = -\frac{6}{(z-4)^2} \implies f'(0) = -\frac{6}{(-4)^2} = -\frac{6}{16} = -\frac{3}{8}$$
+          ③ <strong>拡張公式（$n=1$）を適用：</strong>
+          $$\int_C \frac{z+2}{z^2(z-4)}\,dz = \int_C \frac{f(z)}{z^2}\,dz = 2\pi i\, f'(0) = 2\pi i\left(-\frac{3}{8}\right) = -\frac{3}{4}\pi i$$
+          <span class="sol-ans">$-\dfrac{3}{4}\pi i$</span>
         </div>
       </div>
     </details>
