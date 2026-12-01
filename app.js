@@ -11,6 +11,7 @@
     overview: document.getElementById('tab-overview'),
     chapter2: document.getElementById('tab-chapter2'),
     chapter3: document.getElementById('tab-chapter3'),
+    pastexam: document.getElementById('tab-pastexam'),
   };
 
   function loadChecks() {
@@ -215,6 +216,7 @@
     panels.overview.innerHTML = window.CONTENT_OVERVIEW || '';
     panels.chapter2.innerHTML = window.CONTENT_CHAPTER2 || '';
     panels.chapter3.innerHTML = window.CONTENT_CHAPTER3 || '';
+    panels.pastexam.innerHTML = window.CONTENT_PASTEXAM || '';
 
     initTheme();
     initControls();
