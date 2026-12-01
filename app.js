@@ -12,6 +12,7 @@
     chapter2: document.getElementById('tab-chapter2'),
     chapter3: document.getElementById('tab-chapter3'),
     pastexam: document.getElementById('tab-pastexam'),
+    assignments: document.getElementById('tab-assignments'),
   };
 
   function loadChecks() {
@@ -217,6 +218,7 @@
     panels.chapter2.innerHTML = window.CONTENT_CHAPTER2 || '';
     panels.chapter3.innerHTML = window.CONTENT_CHAPTER3 || '';
     panels.pastexam.innerHTML = window.CONTENT_PASTEXAM || '';
+    panels.assignments.innerHTML = window.CONTENT_ASSIGNMENTS || '';
 
     initTheme();
     initControls();
