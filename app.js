@@ -8,6 +8,7 @@
   let activeFilter = 'all';
   let searchQuery = '';
   let allExpanded = false;
+  const tabScrollPos = {};
 
   const panels = {
     overview: document.getElementById('tab-overview'),
@@ -311,7 +312,10 @@
   function initControls() {
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        activeTab = btn.dataset.tab;
+        const nextTab = btn.dataset.tab;
+        if (nextTab === activeTab && !searchQuery) return;
+        tabScrollPos[activeTab] = window.scrollY;
+        activeTab = nextTab;
         document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
         // Clear search if user clicks a tab
         if (searchQuery) {
@@ -320,7 +324,10 @@
           document.getElementById('clearSearch').classList.add('hidden');
         }
         applyFilters();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        const savedY = tabScrollPos[activeTab];
+        if (typeof savedY === 'number') {
+          window.scrollTo({ top: savedY, behavior: 'auto' });
+        }
       });
     });
 
