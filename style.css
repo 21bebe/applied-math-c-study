@@ -296,6 +296,129 @@ body {
   color: #fff;
 }
 
+.pill-retry.active {
+  background: var(--warn);
+  border-color: var(--warn);
+  color: #fff;
+}
+
+.progress-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.prob-bar-fill {
+  background: linear-gradient(90deg, #16a34a, #0f766e);
+}
+
+.prob-stats-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 0.76rem;
+}
+
+.retry-stat {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.reset-link {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.74rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 2px 4px;
+}
+
+.reset-link:hover {
+  color: var(--exam);
+}
+
+/* Problem Status Buttons */
+.prob-actions {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.status-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.status-btn.btn-done.active {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+.status-btn.btn-retry.active {
+  background: var(--warn);
+  border-color: var(--warn);
+  color: #fff;
+}
+
+.problem-card.status-done {
+  border-left: 4px solid #16a34a;
+}
+
+.problem-card.status-done .problem-head {
+  background: color-mix(in srgb, #16a34a 5%, var(--surface));
+}
+
+.problem-card.status-retry {
+  border-left: 4px solid var(--warn);
+}
+
+.problem-card.status-retry .problem-head {
+  background: color-mix(in srgb, var(--warn) 7%, var(--surface));
+}
+
+/* Sub-problem checkboxes */
+.problem-sublist li.has-subcheck {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.sub-check {
+  margin-top: 4px;
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  accent-color: #16a34a;
+  cursor: pointer;
+}
+
+.sub-check-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.problem-sublist li.sub-checked .sub-check-body {
+  opacity: 0.58;
+}
+
 /* Main Layout */
 .main-layout {
   max-width: 1160px;
