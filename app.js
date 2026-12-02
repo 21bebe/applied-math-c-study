@@ -16,6 +16,7 @@
     chapter3: document.getElementById('tab-chapter3'),
     pastexam: document.getElementById('tab-pastexam'),
     assignments: document.getElementById('tab-assignments'),
+    extra: document.getElementById('tab-extra'),
   };
 
   function loadJson(key) {
@@ -378,6 +379,7 @@
     panels.chapter3.innerHTML = window.CONTENT_CHAPTER3 || '';
     panels.pastexam.innerHTML = window.CONTENT_PASTEXAM || '';
     panels.assignments.innerHTML = window.CONTENT_ASSIGNMENTS || '';
+    panels.extra.innerHTML = window.CONTENT_EXTRA || '';
 
     initTheme();
     initControls();
